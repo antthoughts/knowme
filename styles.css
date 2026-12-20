@@ -51,17 +51,73 @@ h2 {
   margin-top: 1em;
 }
 
+/* Technical Proficiency table */
 table {
   width: 100%;
-  border: 1px solid black;
-  border-collapse: collapse;
+  border: 1px solid #e2d3c2;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 0.6em;
+  overflow: hidden;
   margin-top: 1em;
+  font-size: 0.95em;
+}
+
+table caption {
+  position: absolute;
+  left: -9999px; /* visible to screen readers only */
 }
 
 th, td {
-  padding: 10px;
+  padding: 0.75em 1em;
   text-align: left;
-  border: 1px solid black;
+  vertical-align: top;
+  line-height: 1.5;
+  border-bottom: 1px solid #eadfd2;
+}
+
+thead th {
+  background-color: #3d250e;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.8em;
+  border-bottom: 0;
+}
+
+tbody th {
+  width: 28%;
+  background-color: #f6ece0;
+  color: #3d250e;
+  font-weight: 700;
+  border-right: 1px solid #e2d3c2;
+}
+
+tbody tr:nth-child(even) td {
+  background-color: #fbf7f2;
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  thead {
+    display: none;
+  }
+  table, tbody, tr, th, td {
+    display: block;
+    width: 100%;
+  }
+  tbody th {
+    border-right: 0;
+    border-bottom: 0;
+    padding-bottom: 0.25em;
+  }
+  tbody td {
+    padding-top: 0.25em;
+  }
 }
 
 ul {
